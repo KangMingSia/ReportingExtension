@@ -2,8 +2,8 @@
 <PermissionSets>
   <PermissionSet RoleID="REPORTINGEXTENSION" RoleName="ReportingExtension">
     <Permission>
-      <ObjectID>50089</ObjectID>
-      <ObjectType>8</ObjectType>
+      <ObjectID>50019</ObjectID>
+      <ObjectType>5</ObjectType>
       <ReadPermission>0</ReadPermission>
       <InsertPermission>0</InsertPermission>
       <ModifyPermission>0</ModifyPermission>
@@ -13,6 +13,16 @@
     </Permission>
     <Permission>
       <ObjectID>50088</ObjectID>
+      <ObjectType>8</ObjectType>
+      <ReadPermission>0</ReadPermission>
+      <InsertPermission>0</InsertPermission>
+      <ModifyPermission>0</ModifyPermission>
+      <DeletePermission>0</DeletePermission>
+      <ExecutePermission>1</ExecutePermission>
+      <SecurityFilter />
+    </Permission>
+    <Permission>
+      <ObjectID>50089</ObjectID>
       <ObjectType>8</ObjectType>
       <ReadPermission>0</ReadPermission>
       <InsertPermission>0</InsertPermission>

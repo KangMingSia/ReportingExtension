@@ -2,7 +2,7 @@
   "id": "abb9dd37-69a0-459a-8100-d48fd6e49f28",
   "name": "ReportingExtension",
   "publisher": "Default Publisher",
-      "version": "1.0.0.3",
+      "version": "1.0.0.4",
     "brief": "",
     "description": "",
     "privacyStatement": "",
@@ -18,7 +18,7 @@
     "application": "23.0.0.0",
     "idRanges": [
         {
-            "from": 50087,
+            "from": 50017,
             "to": 67150
         }
     ],
