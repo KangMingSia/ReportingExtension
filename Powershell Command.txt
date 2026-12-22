@@ -1,11 +1,13 @@
 Uninstall-NAVApp -ServerInstance "FMI_BC230_Dev" -Name "ReportingExtension"
 Unpublish-NAVApp -ServerInstance "FMI_BC230_Dev" -Name "ReportingExtension"
-Publish-NAVApp -ServerInstance "FMI_BC230_Dev" -Path ""
+Publish-NAVApp -ServerInstance "FMI_BC230_Dev" -Path "" -Skipverification
 Sync-NAVApp -ServerInstance "FMI_BC230_Dev" -Name "ReportingExtension"
+Start-NAVAppDataUpgrade -ServerInstance "FMI_BC230_Dev" -Name "ReportingExtension"
 Install-NAVApp -ServerInstance "FMI_BC230_Dev" -Name "ReportingExtension"
 
 Uninstall-NAVApp -ServerInstance "FMI_BC230" -Name "ReportingExtension"
 Unpublish-NAVApp -ServerInstance "FMI_BC230" -Name "ReportingExtension"
-Publish-NAVApp -ServerInstance "FMI_BC230" -Path ""
+Publish-NAVApp -ServerInstance "FMI_BC230" -Path "" -Skipverification
 Sync-NAVApp -ServerInstance "FMI_BC230" -Name "ReportingExtension"
+Start-NAVAppDataUpgrade -ServerInstance "FMI_BC230" -Name "ReportingExtension"
 Install-NAVApp -ServerInstance "FMI_BC230" -Name "ReportingExtension"
