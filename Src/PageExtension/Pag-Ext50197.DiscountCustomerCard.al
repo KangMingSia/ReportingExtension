@@ -8,11 +8,6 @@ pageextension 50197 "Discount Customer Card" extends "Customer Card"
             {
                 ApplicationArea = All;
                 ToolTip = 'Specifies whether discount control is enabled for this customer.';
-
-                trigger OnValidate()
-                begin
-                    CurrPage.Update(false);
-                end;
             }
 
             field("Max. Discount %"; Rec."Max. Discount %")
