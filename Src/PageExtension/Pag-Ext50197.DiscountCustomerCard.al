@@ -15,6 +15,11 @@ pageextension 50197 "Discount Customer Card" extends "Customer Card"
                 ApplicationArea = All;
                 Editable = Rec."Enable Discount Control";
                 ToolTip = 'Specifies the maximum combined line and invoice discount allowed for this customer.';
+                trigger OnValidate()
+                begin
+                    CurrPage.SaveRecord();
+                    CurrPage.Update(false);
+                end;
             }
         }
     }
